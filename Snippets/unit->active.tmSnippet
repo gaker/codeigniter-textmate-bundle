@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>content</key>
-	<string>\$this-&gt;unit-&gt;active${1:FALSE});</string>
+	<string>\$this-&gt;unit-&gt;active(${1:FALSE});</string>
 	<key>name</key>
 	<string>unit-&gt;active</string>
 	<key>scope</key>

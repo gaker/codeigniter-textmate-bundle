@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>content</key>
-	<string>\$this-zip-&gt;get_zip();</string>
+	<string>\$this-&gt;zip-&gt;get_zip();</string>
 	<key>name</key>
 	<string>zip-&gt;get_zip</string>
 	<key>scope</key>

@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>content</key>
-	<string>\$this-&gt;upload-&gt;initialize(${:1config});</string>
+	<string>\$this-&gt;upload-&gt;initialize(${1:config});</string>
 	<key>name</key>
 	<string>upload-&gt;initialize</string>
 	<key>scope</key>
