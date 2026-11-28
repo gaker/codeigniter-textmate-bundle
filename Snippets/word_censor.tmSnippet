@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>content</key>
-	<string>${1:\$str} = word_censor(${1:\$str}, ${2:\$naughty_words_array}, '${3:Word Replacement}}');</string>
+	<string>${1:\$str} = word_censor(${1:\$str}, ${2:\$naughty_words_array}, '${3:Word Replacement}');</string>
 	<key>name</key>
 	<string>word_censor</string>
 	<key>scope</key>

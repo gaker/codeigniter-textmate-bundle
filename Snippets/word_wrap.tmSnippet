@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>content</key>
-	<string>echo word_wrap(${1:\$string}, {2:char_count});</string>
+	<string>echo word_wrap(${1:\$string}, ${2:char_count});</string>
 	<key>name</key>
 	<string>word_wrap</string>
 	<key>scope</key>

@@ -6,7 +6,7 @@
 	<string>\$this-&gt;email-&gt;bcc(${1:email_address}, ${2:limit});
 </string>
 	<key>name</key>
-	<string>email-&gt;bcc</string>
+	<string>email-&gt;bcc</string>
 	<key>scope</key>
 	<string>source.php</string>
 	<key>tabTrigger</key>

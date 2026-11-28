@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>content</key>
-	<string>\$this-trackback-&gt;display_errors();</string>
+	<string>\$this-&gt;trackback-&gt;display_errors();</string>
 	<key>name</key>
 	<string>trackback-&gt;display_errors</string>
 	<key>scope</key>
